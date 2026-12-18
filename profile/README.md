@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/Railmark/Railmark">
-    <img src="https://raw.githubusercontent.com/Railmark/Railmark/main/resources/icon.png" alt="Railmark Logo" width="84" height="84" />
+    <img src="https://raw.githubusercontent.com/Railmark/.github/main/profile/logo.jpg" alt="Railmark Logo" width="96" height="96" />
   </a>
 
   <h1>Railmark</h1>
