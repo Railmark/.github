@@ -1,16 +1,20 @@
 <div align="center">
-  <a href="https://github.com/Railmark/Railmark">
+  <a href="https://railmark-website.vercel.app">
     <img src="https://raw.githubusercontent.com/Railmark/.github/main/profile/logo.jpg" alt="Railmark Logo" width="96" height="96" />
   </a>
 
   <h1>Railmark</h1>
 
   <p>
-    <strong>Requirement-driven release, approval &amp; Git workbench for human–agent engineering teams.</strong>
+    <strong>Local-first release, approval &amp; Git workbench — lightweight cloud team sync with local-bound AI coding agents.</strong>
   </p>
 
   <p>
-    <a href="https://github.com/Railmark/Railmark"><strong>Explore Railmark</strong></a>
+    <a href="https://railmark-website.vercel.app"><strong>Website</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://railmark-lake.vercel.app"><strong>Web App</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Railmark/Railmark">Repository</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/Railmark/Railmark/blob/main/README.zh-CN.md">简体中文</a>
     &nbsp;·&nbsp;
@@ -30,23 +34,24 @@
 
 ## Why Railmark
 
-Modern engineering teams juggle business requirements, release schedules, code branches, and AI coding agents across disconnected tools. **Railmark** brings them into one **local-first desktop workbench**—connecting requirement intake, atomic team & Bot orchestration, human review/approval queues, and local Git branch verification without turning into another chat app or wiki.
+Engineering teams often split release schedules, requirement discussions, product sign-offs, local Git checks, and AI coding agents across disconnected tools. **Railmark** brings these steps into one **local-first desktop workbench** paired with a lightweight cloud collaboration ledger, without becoming another chat room or wiki.
 
 ## How It Works
 
 | Stage | What Railmark Handles |
 | :--- | :--- |
-| **1. Requirement Intake** | Parse specs from DingTalk Docs, authenticated web pages (Ego Lite), or pasted text into structured requirements and sub-issues. |
-| **2. Atomic Teams & Multi-Bot Orchestration** | Compose flexible squads of human members and pluggable coding agents (**Codex**, **Claude Code**, **Gemini**, **Cursor**, **OpenCode**, **Grok**, or custom CLIs) on a visual workflow canvas (`@xyflow/react`). |
-| **3. Review, Approval & Handoff** | Manage backlogs, review queues, Kanban boards, calendars, and traceable decision sign-offs so work stays handoff-ready when people or Bots change. |
-| **4. Isolated Execution & Release Checks** | Run AI CLI tasks in isolated repo copies, inspect local Git branches, diffs, and stashes, and catch branch drift or cross-version conflicts before release. |
+| **1. Requirement Pool & Planning** | Triage unscheduled and scheduled requirements, track Business Line × Version goals, review Kanban boards and calendars, and detect `> 100%` cross-version member capacity conflicts. |
+| **2. Discussion & Product Sign-off** | Keep requirement comments, single-level quoted replies, `@` mentions, and an unread inbox alongside traceable product confirmation handoffs (`submit → confirm/return → continue`). |
+| **3. Cloud Bot Ledger & Local Agents** | Sync atomic squads, `?invite=<token>` placeholder seats, built-in Bot workflow state, 90-second mutex execution leases, and redacted summaries in Supabase while running all AI coding agents (**Codex**, **Claude Code**, **Gemini**, **Cursor**, **OpenCode**, **Grok**, or custom CLIs) locally. |
+| **4. Local Git Lifecycle & Release Checks** | Inspect local branches, working trees, stashes, history, and diffs (`react-diff-view`), and catch branch drift or cross-version duplicate bindings before shipping. |
 
-## Runtime Modes
+## Runtime Architecture
 
-- **Local Desktop (Go + MyGo + SQLite)**: Full local Git inspection, isolated CLI automation, and local workspace storage for macOS (with a Windows x64 candidate build).
-- **Cloud Team Control Plane (Optional · Supabase + Vercel)**: Sync teams, squads, Bot configurations, workflows, releases, and delivery logs with Postgres + Row-Level Security (RLS).
-- **Static Web Preview**: Runs directly in the browser with `localStorage` fallback before signing in.
+- **Desktop App (Go + MyGo + SQLite)**: All Git repository reads/writes, isolated repo copy automation, and AI coding agent execution stay on each developer's machine (macOS and Windows x64 candidate). No source code, local filesystem paths, or credentials are uploaded.
+- **Lightweight Cloud Ledger (Supabase Auth + Postgres + Realtime)**: Syncs accounts, teams, discussions, notifications, approval handoffs, and built-in Bot workflow state with zero hosted agent compute.
+- **Web Workspace (Next.js Static Export + Vercel)**: Runs in the browser with `localStorage` fallback before signing in, and connects to the hosted cloud ledger once authenticated.
 
-## Featured Repository
+## Repositories
 
-- **[Railmark/Railmark](https://github.com/Railmark/Railmark)** — Local-first, requirement-driven delivery workbench uniting atomic teams, multi-Bot automation workflows, release planning, review/approval queues, and local Git branch verification.
+- **[Railmark/Railmark](https://github.com/Railmark/Railmark)** — Local-first release, approval, and Git workbench with lightweight cloud sync and local-bound AI coding agents.
+- **[Railmark/website](https://github.com/Railmark/website)** — Official product website for Railmark.
